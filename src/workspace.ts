@@ -20,6 +20,8 @@ import {concordance} from './library/concordance.js';
 import {releaseRegister,releaseHistory} from './edition/register.js';
 
 import {reconcile} from './review/reconcile.js';
+import {layerDelta,layerReport} from './nlp/layers.js';
+import {pageGate} from './review/page-gate.js';
 
 type Entry={args:string[];use:(input:unknown[])=>unknown};
 export const table={
@@ -54,6 +56,9 @@ export const table={
   register:{args:['台账','登记册','登记详情'],use:([desk,register,record])=>releaseRegister(readDesk(desk),register,record)},
   'release-history':{args:['登记册','版次条件'],use:([register,query])=>releaseHistory(register,query)},
   reconcile:{args:['原台账','另一份台账','合并登记'],use:([left,right,query])=>reconcile(readDesk(left),readDesk(right),query)},
+  layers:{args:['台账','分层核对条件'],use:([desk,query])=>layerReport(readDesk(desk),query)},
+  'layer-delta':{args:['旧台账','新台账'],use:([previous,next])=>layerDelta(readDesk(previous),readDesk(next))},
+  'page-check':{args:['台账','科普页核对条件'],use:([desk,query])=>pageGate(readDesk(desk),query)},
   gate:{args:['台账','人工标注','核验指标'],use:([desk,labels,policy])=>gate(readDesk(desk),labels,policy)}
 } satisfies Record<string,Entry>;
 export type Action=keyof typeof table;

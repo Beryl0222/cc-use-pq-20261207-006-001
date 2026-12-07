@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "desk": "cac86c505cb75fa2e772045f9bb71a1b10100fd31bfd1430bdf935eb805ad741",
+  "kind": "advisor",
+  "ticket": "layer-advisor-1",
+  "rows": [
+    {
+      "assertion": "fdd329100720699d0b2f7093c6c11e",
+      "evidence": "d4d1df2e92e16baf258827987c525fbfd14adc9a9fad05ddd98de04ba4375928",
+      "scene": "credits-notes",
+      "cue": "direct",
+      "caption": "阮岑到访榆渡",
+      "year": 822
+    },
+    {
+      "assertion": "1fe42e6bb04b4707e0f4f9850ef885",
+      "evidence": "2ed4a6e13e7ef0348fbfa06bbeb02f53146646e1dca13401ab9f2feed42f47a7",
+      "scene": "credits-notes",
+      "cue": "doubt",
+      "caption": "景和二年，札记引史官语：“阮岑到访榆渡？此事尚待查证。”同年，阮峤抵达榆渡，监修津桥",
+      "year": 822
+    }
+  ],
+  "fingerprint": "db393c592751c8c23fe5f3e50cedc679cefef689dad56d6d9267c99b09380a11"
+}

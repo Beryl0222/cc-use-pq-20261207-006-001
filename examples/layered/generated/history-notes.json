@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "edition": "layer-demo-20261207",
+  "mode": "companion",
+  "source": "cac86c505cb75fa2e772045f9bb71a1b10100fd31bfd1430bdf935eb805ad741",
+  "chapters": [
+    {
+      "scene": "credits-notes",
+      "title": "片尾史料说明·分层核对",
+      "cues": [
+        {
+          "cue": "direct",
+          "at": 1000,
+          "ends": 5000,
+          "label": "历史说明",
+          "text": "关于阮岑，史官沈晦在原信中确认：“阮岑到访榆渡”。",
+          "claims": [
+            {
+              "id": "fdd329100720699d0b2f7093c6c11e",
+              "range": {
+                "start": 17,
+                "end": 23,
+                "quote": "阮岑到访榆渡"
+              },
+              "evidence": [
+                {
+                  "document": "letter",
+                  "edition": "yuan-xin",
+                  "credit": "拟造沈晦《北行原信》",
+                  "span": {
+                    "start": 15,
+                    "end": 21,
+                    "quote": "阮岑到访榆渡"
+                  }
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "issues": [
+    {
+      "scene": "credits-notes",
+      "cue": "chain",
+      "id": "credits-notes-chain-0-unparsed-relation",
+      "reason": "unparsed-relation"
+    },
+    {
+      "scene": "credits-notes",
+      "cue": "doubt",
+      "id": "credits-notes-doubt-0-unparsed-relation",
+      "reason": "unparsed-relation"
+    },
+    {
+      "scene": "credits-notes",
+      "cue": "missing",
+      "id": "credits-notes-missing-0-unclosed-delimiter",
+      "reason": "unclosed-delimiter"
+    },
+    {
+      "scene": "credits-notes",
+      "cue": "unclear",
+      "id": "credits-notes-unclear-0-unparsed-relation",
+      "reason": "unparsed-relation"
+    }
+  ],
+  "rejected": [
+    {
+      "scene": "credits-notes",
+      "cue": "chain"
+    },
+    {
+      "scene": "credits-notes",
+      "cue": "doubt"
+    },
+    {
+      "scene": "credits-notes",
+      "cue": "missing"
+    },
+    {
+      "scene": "credits-notes",
+      "cue": "unclear"
+    }
+  ],
+  "digest": "0ef763763f9b22698420a0e72362a55832f1d195127cd9844bdaad474f832b8c"
+}

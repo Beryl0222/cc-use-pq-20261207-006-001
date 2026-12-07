@@ -1,0 +1,252 @@
+{
+  "ok": true,
+  "srtRoundtrip": {
+    "ok": true,
+    "rows": [
+      {
+        "index": 1,
+        "start": 1000,
+        "end": 5000,
+        "text": "关于阮岑，史官沈晦在原信中确认：“阮岑到访榆渡”。"
+      },
+      {
+        "index": 2,
+        "start": 6000,
+        "end": 11000,
+        "text": "札记记载：史官引向导的话说‘阮岑到访榆渡’，随即声明这件事尚待查证。"
+      },
+      {
+        "index": 3,
+        "start": 12000,
+        "end": 19000,
+        "text": "景和二年，札记引史官语：“阮岑到访榆渡？此事尚待查证。”同年，阮峤抵达榆渡，监修津桥。"
+      },
+      {
+        "index": 4,
+        "start": 20000,
+        "end": 24000,
+        "text": "札记记载：史官引向导的话说‘阮岑到访榆渡"
+      },
+      {
+        "index": 5,
+        "start": 25000,
+        "end": 30000,
+        "text": "札记所录为无主引文：“阮岑到访榆渡”，说话人已不可考。"
+      }
+    ]
+  },
+  "citationVerification": [
+    {
+      "attestation": "letter-confirm",
+      "document": "letter",
+      "quote": "阮岑到访榆渡",
+      "slice": "阮岑到访榆渡",
+      "exact": true,
+      "layer": "direct"
+    },
+    {
+      "attestation": "zaji-guide",
+      "document": "zaji",
+      "quote": "阮岑到访榆渡",
+      "slice": "阮岑到访榆渡",
+      "exact": true,
+      "layer": "hearsay"
+    },
+    {
+      "attestation": "zaji-qiao",
+      "document": "zaji",
+      "quote": "阮峤抵达榆渡",
+      "slice": "阮峤抵达榆渡",
+      "exact": true,
+      "layer": "narrative"
+    }
+  ],
+  "bindingCount": 9,
+  "scenarioChecks": {
+    "direct": {
+      "speaker": "史官沈晦",
+      "role": "letter",
+      "stance": "asserted",
+      "citations": [
+        "letter-confirm",
+        "zaji-guide"
+      ]
+    },
+    "chain": {
+      "guide": {
+        "text": "阮岑到访榆渡",
+        "speaker": "向导",
+        "stance": "asserted"
+      },
+      "doubt": {
+        "text": "这件事尚待查证",
+        "speaker": "史官",
+        "stance": "doubt"
+      },
+      "chain": [
+        "札记",
+        "史官",
+        "向导"
+      ]
+    },
+    "innerDoubt": {
+      "question": "阮岑到访榆渡",
+      "doubt": "此事尚待查证",
+      "independent": "同年，阮峤抵达榆渡，监修津桥",
+      "relation": {
+        "kind": "presence",
+        "subject": "qiao",
+        "object": "ferry",
+        "year": 822,
+        "predicate": {
+          "start": 33,
+          "end": 35,
+          "quote": "抵达"
+        },
+        "subjectSpan": {
+          "start": 31,
+          "end": 33,
+          "quote": "阮峤"
+        },
+        "objectSpan": {
+          "start": 35,
+          "end": 37,
+          "quote": "榆渡"
+        },
+        "yearSpan": null
+      }
+    },
+    "missingQuote": {
+      "malformed": true,
+      "returnReason": "引号未闭合或闭引号多余，该层边界无法确定，退回编辑补引号"
+    },
+    "unclearSpeaker": {
+      "status": "return-editor",
+      "reason": "引号内发言找不到可确认的出声人（无归属帧或称呼不明），该层退回编辑补明说话人"
+    },
+    "pageGate": {
+      "shown": [
+        "presence/qiao/ferry/822@doubt",
+        "presence/ruan/ferry/822@direct"
+      ],
+      "verdict": {
+        "pass": true,
+        "shown": 2,
+        "withheld": 7,
+        "cleared": 2
+      },
+      "withholdReasons": [
+        "nested-relay-hearsay",
+        "inner-stance-doubt",
+        "inner-stance-question",
+        "malformed-quote",
+        "speaker-unresolved-return-editor"
+      ]
+    },
+    "publish": {
+      "publishedCues": [
+        "direct"
+      ],
+      "rejected": [
+        "chain",
+        "doubt",
+        "missing",
+        "unclear"
+      ]
+    }
+  },
+  "page": {
+    "verdict": {
+      "pass": true,
+      "shown": 2,
+      "withheld": 7,
+      "cleared": 2
+    },
+    "shown": [
+      {
+        "cue": "direct",
+        "key": "presence/ruan/ferry/822@direct",
+        "reviewers": [
+          {
+            "role": "advisor",
+            "reviewer": "advisor-shen"
+          },
+          {
+            "role": "researcher",
+            "reviewer": "clerk-lin"
+          }
+        ],
+        "evidence": [
+          "letter-confirm"
+        ]
+      },
+      {
+        "cue": "doubt",
+        "key": "presence/qiao/ferry/822@doubt",
+        "reviewers": [
+          {
+            "role": "advisor",
+            "reviewer": "advisor-shen"
+          },
+          {
+            "role": "researcher",
+            "reviewer": "clerk-lin"
+          }
+        ],
+        "evidence": [
+          "zaji-qiao"
+        ]
+      }
+    ]
+  },
+  "deltas": {
+    "quote": {
+      "summary": {
+        "utterancesBefore": 15,
+        "utterancesAfter": 16,
+        "changed": 1,
+        "citationAdded": 2,
+        "citationRemoved": 0,
+        "citationChanged": 0
+      },
+      "citationChanges": [
+        {
+          "attestation": "letter-confirm",
+          "state": "added",
+          "linkBefore": null,
+          "linkAfter": "exact-equal"
+        },
+        {
+          "attestation": "zaji-guide",
+          "state": "added",
+          "linkBefore": null,
+          "linkAfter": "exact-equal"
+        }
+      ]
+    },
+    "comma": {
+      "summary": {
+        "utterancesBefore": 15,
+        "utterancesAfter": 15,
+        "changed": 3,
+        "citationAdded": 0,
+        "citationRemoved": 0,
+        "citationChanged": 2
+      },
+      "citationChanges": [
+        {
+          "attestation": "letter-confirm",
+          "state": "quote-changed",
+          "linkBefore": "exact-equal",
+          "linkAfter": "content-contains-citation"
+        },
+        {
+          "attestation": "zaji-guide",
+          "state": "quote-changed",
+          "linkBefore": "exact-equal",
+          "linkAfter": "content-contains-citation"
+        }
+      ]
+    }
+  }
+}

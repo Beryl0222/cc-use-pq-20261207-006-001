@@ -1,0 +1,17 @@
+{
+  "ticket": "layer-research-1",
+  "fingerprint": "3502e5b7e270f1331f90ae18ed0fa5f1a97c6fc90ee9c6255f7440ac4fb3cb52",
+  "reviewer": "clerk-lin",
+  "answers": [
+    {
+      "assertion": "fdd329100720699d0b2f7093c6c11e",
+      "disposition": "approve",
+      "note": "逐字核对史官《北行原信》甲本坐标，确认系沈晦本人原信措辞"
+    },
+    {
+      "assertion": "1fe42e6bb04b4707e0f4f9850ef885",
+      "disposition": "approve",
+      "note": "独立事项阮峤抵达榆渡核对《榆渡札记》叙述叶；内层引语另列分层核对"
+    }
+  ]
+}

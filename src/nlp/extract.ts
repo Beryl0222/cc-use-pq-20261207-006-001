@@ -1,7 +1,9 @@
 import type {Alert,Candidate,ClaimKind,Cue,Piece,Scene,Span,Work} from '../model.js';
 import {digest} from '../fingerprint.js';
-import {fold,mask,predicates,segment,viewpoint,warn,type Clause} from './discourse.js';
+import {span} from '../project.js';
+import {fold,mask,predicateHits,predicates,segment,viewpoint,warn,type Clause} from './discourse.js';
 import {dates,eligible,lexicon,names,type NameHit} from './lexicon.js';
+import {isDirectConfirmationFrame} from './layers.js';
 
 const objects={appointment:'office',presence:'place',use:'object'} as const;
 interface Context {
@@ -36,8 +38,16 @@ function classifyClause(scene:Scene,cue:Cue,clause:Clause,ctx:Context,index:Retu
     ctx.yearEvidence=ctx.year===null?null:piece(scene,cue,seen[0].span);
   }
   const hits=predicates(cue,clause,visible);
-  if (scene.style==='explanation'&&clause.nested.some(area=>predicates(cue,{...clause,span:area},fold(area.quote)).length)){
-    add('unparsed-relation','内层引文出现历史关系，不能替代对引文中陈述的核对');
+  if (scene.style==='explanation'){
+    for (const area of clause.nested){
+      if (!predicates(cue,{...clause,span:area},fold(area.quote)).length) continue;
+      const prefix=cue.text.slice(clause.span.start,area.start);
+      if (isDirectConfirmationFrame(prefix)){
+        output.push(...classifyDirectQuote(scene,cue,area,ctx,index,work));
+      } else {
+        add('unparsed-relation','内层引文出现历史关系，不能替代对引文中陈述的核对');
+      }
+    }
   }
   if (!hits.length) return {output,alerts};
   if (hits.length>1){
@@ -78,6 +88,42 @@ function classifyClause(scene:Scene,cue:Cue,clause:Clause,ctx:Context,index:Retu
   };
   output.push({...body,id:digest(body).slice(0,30)});
   return {output,alerts};
+}
+
+/**
+ * 内层引文若属于「当事人在原信等一手载体中直接确认」帧，
+ * 则把引文内部的关系提升为可核对候选；两层转引/内层质疑仍只留核对提示。
+ */
+function classifyDirectQuote(scene:Scene,cue:Cue,area:Span,ctx:Context,
+    index:ReturnType<typeof lexicon>,work:Work):Candidate[]{
+  const inner=span(cue.text,area.start+1,area.end-1);
+  const text=fold(inner.quote);
+  const hits=predicateHits(cue,inner.start,text);
+  if (hits.length!==1) return [];
+  const action=hits[0];
+  const before=text.slice(0,action.at);
+  const after=text.slice(action.end);
+  const seenYear=dates(cue,text,inner.start,work.years);
+  let year=ctx.year;
+  let yearEvidence=ctx.yearEvidence;
+  if (seenYear.length===1){year=seenYear[0].value;yearEvidence=piece(scene,cue,seenYear[0].span);}
+  if (year===null) return [];
+  const personOptions=names(index,cue,inner.start,before,'person');
+  const personChoice=choice(personOptions,year);
+  if (!personChoice) return [];
+  const placeOptions=names(index,cue,action.span.end,after,objects[action.kind]);
+  const placeChoice=choice(placeOptions,year);
+  if (!placeChoice) return [];
+  const prefix=cue.text.slice(0,area.start);
+  const document=work.sources.find(s=>(s.labels??[]).some(word=>prefix.includes(word)))?.id??null;
+  const ref=piece(scene,cue,inner);
+  const body={
+    ...ref,kind:action.kind as ClaimKind,subject:personChoice.id,object:placeChoice.id,year,view:'asserted' as const,
+    yearEvidence,subjectEvidence:piece(scene,cue,personChoice.span),objectEvidence:piece(scene,cue,placeChoice.span),
+    predicate:action.span,audience:scene.style,speaker:cue.speaker,
+    layer:{kind:'direct-confirmation' as const,speaker:null,document}
+  };
+  return [{...body,id:digest(body).slice(0,30)}];
 }
 
 export function extract(work:Work){

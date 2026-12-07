@@ -9,6 +9,12 @@ const verbs:ReadonlyArray<readonly [ClaimKind,RegExp]>=[
   ['presence',/到访|抵达|迁入|驻在/g],
   ['use',/使用|携带|佩用|手持/g]
 ];
+export function predicateHits(cue:Cue,offset:number,visible:string){
+  return verbs.flatMap(([kind,query])=>[...visible.matchAll(query)].map(m=>({
+    kind,at:m.index!,end:m.index!+m[0].length,
+    span:span(cue.text,offset+m.index!,offset+m.index!+m[0].length)
+  }))).sort((a,b)=>a.at-b.at);
+}
 export interface Clause {
   span:Span;
   separator:string;
@@ -57,10 +63,7 @@ export function mask(body:string,part:Clause){
   return letters.join('');
 }
 export function predicates(cue:Cue,clause:Clause,visible:string){
-  return verbs.flatMap(([kind,query])=>[...visible.matchAll(query)].map(m=>({
-    kind,at:m.index!,end:m.index!+m[0].length,
-    span:span(cue.text,clause.span.start+m.index!,clause.span.start+m.index!+m[0].length)
-  }))).sort((a,b)=>a.at-b.at);
+  return predicateHits(cue,clause.span.start,visible);
 }
 
 export function viewpoint(scene:Scene,cue:Cue,visible:string,before:string,separator:string):View{

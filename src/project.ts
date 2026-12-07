@@ -32,9 +32,11 @@ function era(raw:unknown):YearRule{
   return {name:pattern(d.name,/^[\u3400-\u9fff]{2,12}$/,'年号'),first,last};
 }
 function source(raw:unknown):Source{
-  const d=fields(raw,['id','edition','credit','kind','text']);
+  const d=fields(raw,['id','edition','credit','kind','text'],['labels']);
+  const labels=d.labels===undefined?undefined:distinct(vector(d.labels,1,12,v=>label(v,'文献称呼',24)),v=>v);
   return {id:ref(d.id,'文献编号'),edition:ref(d.edition,'版本'),
-    credit:label(d.credit,'出处',200),kind:selected(d.kind,sources,'文献来源性质'),text:text(d.text,'文献正文')};
+    credit:label(d.credit,'出处',200),kind:selected(d.kind,sources,'文献来源性质'),text:text(d.text,'文献正文'),
+    ...(labels?{labels}:{})};
 }
 export function span(text:string,start:number,end:number):Span{
   requireValue(0<=start&&start<end&&end<=text.length,'span','引文坐标超出原文');
@@ -69,16 +71,17 @@ function scene(raw:unknown):Scene{
 
 const signatures={appointment:['person','office'],presence:['person','place'],use:['person','object']} as const;
 export function attestation(raw:unknown,documents:Map<string,Source>,entities:Map<string,Entity>):Attestation{
-  const d=fields(raw,['id','kind','subject','object','year','polarity','document','span']);
+  const d=fields(raw,['id','kind','subject','object','year','polarity','document','span'],['layer']);
   const kind=selected(d.kind,claimKinds,'断言类别');
   const subject=present(entities,ref(d.subject,'主体'));
   const object=present(entities,ref(d.object,'对象'));
   requireValue(subject.kind===signatures[kind][0]&&object.kind===signatures[kind][1],
     'relation','原文证据与事实对象类型不匹配');
   const document=present(documents,ref(d.document,'文献'));
+  const layer=d.layer===undefined?undefined:selected(d.layer,['direct','hearsay','narrative'] as const,'引证层级');
   return {id:ref(d.id,'证据编号'),kind,subject:subject.id,object:object.id,year:year(d.year),
     polarity:selected(d.polarity,['supports','contradicts'],'来源立场'),
-    document:document.id,span:precise(d.span,document.text)};
+    document:document.id,span:precise(d.span,document.text),...(layer?{layer}:{})};
 }
 
 export function work(raw:unknown):Work{

@@ -29,6 +29,9 @@ function matchOne(assertion:Candidate,table:ReturnType<typeof referenceIndex>,do
     const source=docs.get(note.document)!;
     if (note.year!==assertion.year||source.kind!=='primary'){
       background.push(note);
+    } else if (assertion.layer?.kind==='direct-confirmation'&&note.layer==='hearsay'){
+      // 直接确认引文只核对作者本人的确认；同一关系的转引链不作其支持证据
+      background.push(note);
     } else if (note.polarity==='supports'){
       support.push(note);
     } else {

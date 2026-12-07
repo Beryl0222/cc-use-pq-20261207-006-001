@@ -37,7 +37,10 @@ export interface Source {
   credit:string;
   kind:typeof sources[number];
   text:string;
+  /** 文献在转述链中的称呼，如「札记」「原信」，用于把帧语中的说话层定位到文献 */
+  labels?:string[];
 }
+export type CitationLayer='direct'|'hearsay'|'narrative';
 export interface Relation {
   kind:ClaimKind;
   subject:string;
@@ -49,6 +52,8 @@ export interface Attestation extends Relation {
   polarity:'supports'|'contradicts';
   document:string;
   span:Span;
+  /** direct=作者本人直接陈述；hearsay=文献转引他人；narrative=文献自身叙述 */
+  layer?:CitationLayer;
 }
 export interface Cue {
   id:string;
@@ -88,6 +93,14 @@ export interface Candidate extends Relation, Piece {
   predicate:Span;
   audience:Style;
   speaker:string|null;
+  /** 候选来自内层直接确认引文（如史官原信中的确认）时的分层标记 */
+  layer?:CandidateLayer;
+}
+export interface CandidateLayer {
+  kind:'direct-confirmation';
+  speaker:string|null;
+  /** 帧语所指向的文献编号（如原信），无法定位时为 null */
+  document:string|null;
 }
 export interface Alert {
   id:string;

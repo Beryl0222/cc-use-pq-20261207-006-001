@@ -1,0 +1,1678 @@
+{
+  "schema": 1,
+  "deskFingerprint": "cac86c505cb75fa2e772045f9bb71a1b10100fd31bfd1430bdf935eb805ad741",
+  "scenes": [
+    {
+      "scene": "credits-notes",
+      "cue": "direct",
+      "original": {
+        "start": 0,
+        "end": 25,
+        "quote": "关于阮岑，史官沈晦在原信中确认：“阮岑到访榆渡”。"
+      },
+      "malformed": false,
+      "delimiterIssues": [],
+      "utterances": [
+        {
+          "id": "direct#0",
+          "scene": "credits-notes",
+          "cue": "direct",
+          "path": [
+            0
+          ],
+          "depth": 1,
+          "kind": "editor-voice",
+          "role": "editor",
+          "speakerLabel": "编辑",
+          "speakerEntity": null,
+          "speakerSpan": null,
+          "speakerResolved": true,
+          "frame": null,
+          "frameVerb": null,
+          "content": {
+            "start": 0,
+            "end": 25,
+            "quote": "关于阮岑，史官沈晦在原信中确认：“阮岑到访榆渡”。"
+          },
+          "quoteFull": null,
+          "quoteMarks": null,
+          "stance": "reported",
+          "stanceMarkers": [],
+          "parent": null,
+          "children": [
+            "direct#1.1.1"
+          ],
+          "relay": null,
+          "carrier": null,
+          "medium": null,
+          "relation": null,
+          "names": [],
+          "citations": [],
+          "status": "mapped",
+          "returnReason": null,
+          "note": "片尾史料说明的撰写者，是整句转述最外层的声音"
+        },
+        {
+          "id": "direct#1.1.1",
+          "scene": "credits-notes",
+          "cue": "direct",
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "depth": 3,
+          "kind": "quoted-utterance",
+          "role": "letter",
+          "speakerLabel": "史官沈晦",
+          "speakerEntity": "historian",
+          "speakerSpan": {
+            "start": 5,
+            "end": 9,
+            "quote": "史官沈晦"
+          },
+          "speakerResolved": true,
+          "frame": {
+            "start": 5,
+            "end": 16,
+            "quote": "史官沈晦在原信中确认："
+          },
+          "frameVerb": "确认",
+          "content": {
+            "start": 17,
+            "end": 23,
+            "quote": "阮岑到访榆渡"
+          },
+          "quoteFull": {
+            "start": 16,
+            "end": 24,
+            "quote": "“阮岑到访榆渡”"
+          },
+          "quoteMarks": {
+            "open": "“",
+            "close": "”",
+            "openAt": 16,
+            "closeAt": 23
+          },
+          "stance": "asserted",
+          "stanceMarkers": [],
+          "parent": "direct#0",
+          "children": [],
+          "relay": null,
+          "carrier": null,
+          "medium": {
+            "label": "原信",
+            "entityId": null,
+            "role": "letter",
+            "span": {
+              "start": 10,
+              "end": 12,
+              "quote": "原信"
+            },
+            "frameText": "史官沈晦在原信中确认：",
+            "sourceId": "letter"
+          },
+          "relation": {
+            "kind": "presence",
+            "subject": "ruan",
+            "object": "ferry",
+            "year": 822,
+            "predicate": {
+              "start": 19,
+              "end": 21,
+              "quote": "到访"
+            },
+            "subjectSpan": {
+              "start": 17,
+              "end": 19,
+              "quote": "阮岑"
+            },
+            "objectSpan": {
+              "start": 21,
+              "end": 23,
+              "quote": "榆渡"
+            },
+            "yearSpan": null
+          },
+          "names": [
+            {
+              "word": "阮岑",
+              "entityId": "ruan",
+              "kind": "entity",
+              "span": {
+                "start": 17,
+                "end": 19,
+                "quote": "阮岑"
+              },
+              "nodeId": "direct#1.1.1",
+              "path": [
+                1,
+                1,
+                1
+              ],
+              "placement": "content"
+            },
+            {
+              "word": "榆渡",
+              "entityId": "ferry",
+              "kind": "entity",
+              "span": {
+                "start": 21,
+                "end": 23,
+                "quote": "榆渡"
+              },
+              "nodeId": "direct#1.1.1",
+              "path": [
+                1,
+                1,
+                1
+              ],
+              "placement": "content"
+            }
+          ],
+          "citations": [
+            {
+              "attestation": "letter-confirm",
+              "document": "letter",
+              "edition": "yuan-xin",
+              "credit": "拟造沈晦《北行原信》",
+              "layer": "direct",
+              "polarity": "supports",
+              "span": {
+                "start": 15,
+                "end": 21,
+                "quote": "阮岑到访榆渡"
+              },
+              "exact": true,
+              "link": "exact-equal",
+              "sourceDigest": "662f4d7a890d29dd544b17386de28b415b17654a9e2fcd8cbb3760ac578e283d"
+            },
+            {
+              "attestation": "zaji-guide",
+              "document": "zaji",
+              "edition": "jia-ben",
+              "credit": "拟造《榆渡札记》甲本",
+              "layer": "hearsay",
+              "polarity": "supports",
+              "span": {
+                "start": 20,
+                "end": 26,
+                "quote": "阮岑到访榆渡"
+              },
+              "exact": true,
+              "link": "exact-equal",
+              "sourceDigest": "9b8185dbafff6783d43c7e7862be795f89220a53a9d8891b6e31d78cbc3cfea8"
+            }
+          ],
+          "status": "mapped",
+          "returnReason": null,
+          "note": null
+        }
+      ],
+      "occurrences": [
+        {
+          "word": "史官沈晦",
+          "entityId": "historian",
+          "kind": "speaker",
+          "span": {
+            "start": 5,
+            "end": 9,
+            "quote": "史官沈晦"
+          },
+          "nodeId": "direct#1.1",
+          "path": [
+            1,
+            1
+          ],
+          "placement": "frame"
+        },
+        {
+          "word": "阮岑",
+          "entityId": "ruan",
+          "kind": "person",
+          "span": {
+            "start": 2,
+            "end": 4,
+            "quote": "阮岑"
+          },
+          "nodeId": "direct#1.1",
+          "path": [
+            1,
+            1
+          ],
+          "placement": "topic"
+        },
+        {
+          "word": "沈晦",
+          "entityId": "historian",
+          "kind": "person",
+          "span": {
+            "start": 7,
+            "end": 9,
+            "quote": "沈晦"
+          },
+          "nodeId": "direct#1.1",
+          "path": [
+            1,
+            1
+          ],
+          "placement": "topic"
+        },
+        {
+          "word": "阮岑",
+          "entityId": "ruan",
+          "kind": "entity",
+          "span": {
+            "start": 17,
+            "end": 19,
+            "quote": "阮岑"
+          },
+          "nodeId": "direct#1.1.1",
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "placement": "content"
+        },
+        {
+          "word": "榆渡",
+          "entityId": "ferry",
+          "kind": "entity",
+          "span": {
+            "start": 21,
+            "end": 23,
+            "quote": "榆渡"
+          },
+          "nodeId": "direct#1.1.1",
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "placement": "content"
+        }
+      ],
+      "returns": []
+    },
+    {
+      "scene": "credits-notes",
+      "cue": "chain",
+      "original": {
+        "start": 0,
+        "end": 34,
+        "quote": "札记记载：史官引向导的话说‘阮岑到访榆渡’，随即声明这件事尚待查证。"
+      },
+      "malformed": false,
+      "delimiterIssues": [],
+      "utterances": [
+        {
+          "id": "chain#0",
+          "scene": "credits-notes",
+          "cue": "chain",
+          "path": [
+            0
+          ],
+          "depth": 1,
+          "kind": "editor-voice",
+          "role": "editor",
+          "speakerLabel": "编辑",
+          "speakerEntity": null,
+          "speakerSpan": null,
+          "speakerResolved": true,
+          "frame": null,
+          "frameVerb": null,
+          "content": {
+            "start": 0,
+            "end": 34,
+            "quote": "札记记载：史官引向导的话说‘阮岑到访榆渡’，随即声明这件事尚待查证。"
+          },
+          "quoteFull": null,
+          "quoteMarks": null,
+          "stance": "reported",
+          "stanceMarkers": [],
+          "parent": null,
+          "children": [
+            "chain#1.1.0",
+            "chain#1.1.1",
+            "chain#1.1.90"
+          ],
+          "relay": null,
+          "carrier": null,
+          "medium": null,
+          "relation": null,
+          "names": [],
+          "citations": [],
+          "status": "mapped",
+          "returnReason": null,
+          "note": "片尾史料说明的撰写者，是整句转述最外层的声音"
+        },
+        {
+          "id": "chain#1.1.0",
+          "scene": "credits-notes",
+          "cue": "chain",
+          "path": [
+            1,
+            1,
+            0
+          ],
+          "depth": 3,
+          "kind": "record-carrier",
+          "role": "notebook",
+          "speakerLabel": "札记",
+          "speakerEntity": null,
+          "speakerSpan": {
+            "start": 0,
+            "end": 2,
+            "quote": "札记"
+          },
+          "speakerResolved": true,
+          "frame": {
+            "start": 0,
+            "end": 5,
+            "quote": "札记记载："
+          },
+          "frameVerb": "记载",
+          "content": {
+            "start": 5,
+            "end": 33,
+            "quote": "史官引向导的话说‘阮岑到访榆渡’，随即声明这件事尚待查证"
+          },
+          "quoteFull": null,
+          "quoteMarks": null,
+          "stance": "reported",
+          "stanceMarkers": [],
+          "parent": "chain#0",
+          "children": [],
+          "relay": null,
+          "carrier": null,
+          "medium": null,
+          "relation": null,
+          "names": [],
+          "citations": [],
+          "status": "mapped",
+          "returnReason": null,
+          "note": "札记的记载层；编辑逐句转述的对象，其内部再引史官与向导的话"
+        },
+        {
+          "id": "chain#1.1.1",
+          "scene": "credits-notes",
+          "cue": "chain",
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "depth": 3,
+          "kind": "quoted-utterance",
+          "role": "guide",
+          "speakerLabel": "向导",
+          "speakerEntity": "guide",
+          "speakerSpan": {
+            "start": 8,
+            "end": 10,
+            "quote": "向导"
+          },
+          "speakerResolved": true,
+          "frame": {
+            "start": 5,
+            "end": 13,
+            "quote": "史官引向导的话说"
+          },
+          "frameVerb": "引述",
+          "content": {
+            "start": 14,
+            "end": 20,
+            "quote": "阮岑到访榆渡"
+          },
+          "quoteFull": {
+            "start": 13,
+            "end": 21,
+            "quote": "‘阮岑到访榆渡’"
+          },
+          "quoteMarks": {
+            "open": "‘",
+            "close": "’",
+            "openAt": 13,
+            "closeAt": 20
+          },
+          "stance": "asserted",
+          "stanceMarkers": [],
+          "parent": "chain#0",
+          "children": [],
+          "relay": {
+            "label": "史官",
+            "entityId": null,
+            "role": "historian",
+            "span": {
+              "start": 5,
+              "end": 7,
+              "quote": "史官"
+            },
+            "frameText": "史官引向导的话说",
+            "sourceId": null
+          },
+          "carrier": {
+            "label": "札记",
+            "entityId": null,
+            "role": "notebook",
+            "span": {
+              "start": 0,
+              "end": 2,
+              "quote": "札记"
+            },
+            "frameText": "札记记载：",
+            "sourceId": "zaji"
+          },
+          "medium": null,
+          "relation": {
+            "kind": "presence",
+            "subject": "ruan",
+            "object": "ferry",
+            "year": 822,
+            "predicate": {
+              "start": 16,
+              "end": 18,
+              "quote": "到访"
+            },
+            "subjectSpan": {
+              "start": 14,
+              "end": 16,
+              "quote": "阮岑"
+            },
+            "objectSpan": {
+              "start": 18,
+              "end": 20,
+              "quote": "榆渡"
+            },
+            "yearSpan": null
+          },
+          "names": [
+            {
+              "word": "阮岑",
+              "entityId": "ruan",
+              "kind": "entity",
+              "span": {
+                "start": 14,
+                "end": 16,
+                "quote": "阮岑"
+              },
+              "nodeId": "chain#1.1.1",
+              "path": [
+                1,
+                1,
+                1
+              ],
+              "placement": "content"
+            },
+            {
+              "word": "榆渡",
+              "entityId": "ferry",
+              "kind": "entity",
+              "span": {
+                "start": 18,
+                "end": 20,
+                "quote": "榆渡"
+              },
+              "nodeId": "chain#1.1.1",
+              "path": [
+                1,
+                1,
+                1
+              ],
+              "placement": "content"
+            }
+          ],
+          "citations": [
+            {
+              "attestation": "letter-confirm",
+              "document": "letter",
+              "edition": "yuan-xin",
+              "credit": "拟造沈晦《北行原信》",
+              "layer": "direct",
+              "polarity": "supports",
+              "span": {
+                "start": 15,
+                "end": 21,
+                "quote": "阮岑到访榆渡"
+              },
+              "exact": true,
+              "link": "exact-equal",
+              "sourceDigest": "662f4d7a890d29dd544b17386de28b415b17654a9e2fcd8cbb3760ac578e283d"
+            },
+            {
+              "attestation": "zaji-guide",
+              "document": "zaji",
+              "edition": "jia-ben",
+              "credit": "拟造《榆渡札记》甲本",
+              "layer": "hearsay",
+              "polarity": "supports",
+              "span": {
+                "start": 20,
+                "end": 26,
+                "quote": "阮岑到访榆渡"
+              },
+              "exact": true,
+              "link": "exact-equal",
+              "sourceDigest": "9b8185dbafff6783d43c7e7862be795f89220a53a9d8891b6e31d78cbc3cfea8"
+            }
+          ],
+          "status": "mapped",
+          "returnReason": null,
+          "note": null
+        },
+        {
+          "id": "chain#1.1.90",
+          "scene": "credits-notes",
+          "cue": "chain",
+          "path": [
+            1,
+            1,
+            90
+          ],
+          "depth": 3,
+          "kind": "trailing-statement",
+          "role": "historian",
+          "speakerLabel": "史官",
+          "speakerEntity": null,
+          "speakerSpan": {
+            "start": 5,
+            "end": 7,
+            "quote": "史官"
+          },
+          "speakerResolved": true,
+          "frame": {
+            "start": 21,
+            "end": 26,
+            "quote": "，随即声明"
+          },
+          "frameVerb": "声明",
+          "content": {
+            "start": 26,
+            "end": 33,
+            "quote": "这件事尚待查证"
+          },
+          "quoteFull": null,
+          "quoteMarks": null,
+          "stance": "doubt",
+          "stanceMarkers": [
+            {
+              "start": 29,
+              "end": 33,
+              "quote": "尚待查证"
+            }
+          ],
+          "parent": "chain#0",
+          "children": [],
+          "relay": {
+            "label": "史官",
+            "entityId": null,
+            "role": "historian",
+            "span": {
+              "start": 5,
+              "end": 7,
+              "quote": "史官"
+            },
+            "frameText": "史官引向导的话说",
+            "sourceId": null
+          },
+          "carrier": {
+            "label": "札记",
+            "entityId": null,
+            "role": "notebook",
+            "span": {
+              "start": 0,
+              "end": 2,
+              "quote": "札记"
+            },
+            "frameText": "札记记载：",
+            "sourceId": "zaji"
+          },
+          "medium": null,
+          "relation": null,
+          "names": [],
+          "citations": [],
+          "status": "mapped",
+          "returnReason": null,
+          "note": "引号后的同句声明，立场只归属声明者，不回改引号内原话的立场"
+        }
+      ],
+      "occurrences": [
+        {
+          "word": "向导",
+          "entityId": "guide",
+          "kind": "speaker",
+          "span": {
+            "start": 8,
+            "end": 10,
+            "quote": "向导"
+          },
+          "nodeId": "chain#1.1",
+          "path": [
+            1,
+            1
+          ],
+          "placement": "frame"
+        },
+        {
+          "word": "史官",
+          "entityId": null,
+          "kind": "speaker",
+          "span": {
+            "start": 5,
+            "end": 7,
+            "quote": "史官"
+          },
+          "nodeId": "chain#1.1",
+          "path": [
+            1,
+            1
+          ],
+          "placement": "frame"
+        },
+        {
+          "word": "札记",
+          "entityId": null,
+          "kind": "document",
+          "span": {
+            "start": 0,
+            "end": 2,
+            "quote": "札记"
+          },
+          "nodeId": "chain#1.1",
+          "path": [
+            1,
+            1
+          ],
+          "placement": "frame"
+        },
+        {
+          "word": "阮岑",
+          "entityId": "ruan",
+          "kind": "entity",
+          "span": {
+            "start": 14,
+            "end": 16,
+            "quote": "阮岑"
+          },
+          "nodeId": "chain#1.1.1",
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "placement": "content"
+        },
+        {
+          "word": "榆渡",
+          "entityId": "ferry",
+          "kind": "entity",
+          "span": {
+            "start": 18,
+            "end": 20,
+            "quote": "榆渡"
+          },
+          "nodeId": "chain#1.1.1",
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "placement": "content"
+        },
+        {
+          "word": "史官",
+          "entityId": null,
+          "kind": "speaker",
+          "span": {
+            "start": 5,
+            "end": 7,
+            "quote": "史官"
+          },
+          "nodeId": "chain#1.1.90",
+          "path": [
+            1,
+            1,
+            90
+          ],
+          "placement": "frame"
+        }
+      ],
+      "returns": []
+    },
+    {
+      "scene": "credits-notes",
+      "cue": "doubt",
+      "original": {
+        "start": 0,
+        "end": 43,
+        "quote": "景和二年，札记引史官语：“阮岑到访榆渡？此事尚待查证。”同年，阮峤抵达榆渡，监修津桥。"
+      },
+      "malformed": false,
+      "delimiterIssues": [],
+      "utterances": [
+        {
+          "id": "doubt#0",
+          "scene": "credits-notes",
+          "cue": "doubt",
+          "path": [
+            0
+          ],
+          "depth": 1,
+          "kind": "editor-voice",
+          "role": "editor",
+          "speakerLabel": "编辑",
+          "speakerEntity": null,
+          "speakerSpan": null,
+          "speakerResolved": true,
+          "frame": null,
+          "frameVerb": null,
+          "content": {
+            "start": 0,
+            "end": 43,
+            "quote": "景和二年，札记引史官语：“阮岑到访榆渡？此事尚待查证。”同年，阮峤抵达榆渡，监修津桥。"
+          },
+          "quoteFull": null,
+          "quoteMarks": null,
+          "stance": "reported",
+          "stanceMarkers": [],
+          "parent": null,
+          "children": [
+            "doubt#1.1.1",
+            "doubt#1.1.2",
+            "doubt#1.1.91"
+          ],
+          "relay": null,
+          "carrier": null,
+          "medium": null,
+          "relation": null,
+          "names": [],
+          "citations": [],
+          "status": "mapped",
+          "returnReason": null,
+          "note": "片尾史料说明的撰写者，是整句转述最外层的声音"
+        },
+        {
+          "id": "doubt#1.1.1",
+          "scene": "credits-notes",
+          "cue": "doubt",
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "depth": 3,
+          "kind": "quoted-utterance",
+          "role": "historian",
+          "speakerLabel": "史官",
+          "speakerEntity": null,
+          "speakerSpan": {
+            "start": 8,
+            "end": 10,
+            "quote": "史官"
+          },
+          "speakerResolved": true,
+          "frame": {
+            "start": 5,
+            "end": 12,
+            "quote": "札记引史官语："
+          },
+          "frameVerb": "引述",
+          "content": {
+            "start": 13,
+            "end": 19,
+            "quote": "阮岑到访榆渡"
+          },
+          "quoteFull": {
+            "start": 12,
+            "end": 28,
+            "quote": "“阮岑到访榆渡？此事尚待查证。”"
+          },
+          "quoteMarks": {
+            "open": "“",
+            "close": "”",
+            "openAt": 12,
+            "closeAt": 27
+          },
+          "stance": "question",
+          "stanceMarkers": [],
+          "parent": "doubt#0",
+          "children": [],
+          "relay": {
+            "label": "札记",
+            "entityId": null,
+            "role": "notebook",
+            "span": {
+              "start": 5,
+              "end": 7,
+              "quote": "札记"
+            },
+            "frameText": "札记引史官语：",
+            "sourceId": "zaji"
+          },
+          "carrier": null,
+          "medium": null,
+          "relation": {
+            "kind": "presence",
+            "subject": "ruan",
+            "object": "ferry",
+            "year": 822,
+            "predicate": {
+              "start": 15,
+              "end": 17,
+              "quote": "到访"
+            },
+            "subjectSpan": {
+              "start": 13,
+              "end": 15,
+              "quote": "阮岑"
+            },
+            "objectSpan": {
+              "start": 17,
+              "end": 19,
+              "quote": "榆渡"
+            },
+            "yearSpan": null
+          },
+          "names": [
+            {
+              "word": "阮岑",
+              "entityId": "ruan",
+              "kind": "entity",
+              "span": {
+                "start": 13,
+                "end": 15,
+                "quote": "阮岑"
+              },
+              "nodeId": "doubt#1.1.1",
+              "path": [
+                1,
+                1,
+                1
+              ],
+              "placement": "content"
+            },
+            {
+              "word": "榆渡",
+              "entityId": "ferry",
+              "kind": "entity",
+              "span": {
+                "start": 17,
+                "end": 19,
+                "quote": "榆渡"
+              },
+              "nodeId": "doubt#1.1.1",
+              "path": [
+                1,
+                1,
+                1
+              ],
+              "placement": "content"
+            }
+          ],
+          "citations": [
+            {
+              "attestation": "letter-confirm",
+              "document": "letter",
+              "edition": "yuan-xin",
+              "credit": "拟造沈晦《北行原信》",
+              "layer": "direct",
+              "polarity": "supports",
+              "span": {
+                "start": 15,
+                "end": 21,
+                "quote": "阮岑到访榆渡"
+              },
+              "exact": true,
+              "link": "exact-equal",
+              "sourceDigest": "662f4d7a890d29dd544b17386de28b415b17654a9e2fcd8cbb3760ac578e283d"
+            },
+            {
+              "attestation": "zaji-guide",
+              "document": "zaji",
+              "edition": "jia-ben",
+              "credit": "拟造《榆渡札记》甲本",
+              "layer": "hearsay",
+              "polarity": "supports",
+              "span": {
+                "start": 20,
+                "end": 26,
+                "quote": "阮岑到访榆渡"
+              },
+              "exact": true,
+              "link": "exact-equal",
+              "sourceDigest": "9b8185dbafff6783d43c7e7862be795f89220a53a9d8891b6e31d78cbc3cfea8"
+            }
+          ],
+          "status": "mapped",
+          "returnReason": null,
+          "note": null
+        },
+        {
+          "id": "doubt#1.1.2",
+          "scene": "credits-notes",
+          "cue": "doubt",
+          "path": [
+            1,
+            1,
+            2
+          ],
+          "depth": 3,
+          "kind": "quoted-utterance",
+          "role": "historian",
+          "speakerLabel": "史官",
+          "speakerEntity": null,
+          "speakerSpan": {
+            "start": 8,
+            "end": 10,
+            "quote": "史官"
+          },
+          "speakerResolved": true,
+          "frame": {
+            "start": 5,
+            "end": 12,
+            "quote": "札记引史官语："
+          },
+          "frameVerb": "引述",
+          "content": {
+            "start": 20,
+            "end": 26,
+            "quote": "此事尚待查证"
+          },
+          "quoteFull": {
+            "start": 12,
+            "end": 28,
+            "quote": "“阮岑到访榆渡？此事尚待查证。”"
+          },
+          "quoteMarks": {
+            "open": "“",
+            "close": "”",
+            "openAt": 12,
+            "closeAt": 27
+          },
+          "stance": "doubt",
+          "stanceMarkers": [
+            {
+              "start": 22,
+              "end": 26,
+              "quote": "尚待查证"
+            }
+          ],
+          "parent": "doubt#0",
+          "children": [],
+          "relay": {
+            "label": "札记",
+            "entityId": null,
+            "role": "notebook",
+            "span": {
+              "start": 5,
+              "end": 7,
+              "quote": "札记"
+            },
+            "frameText": "札记引史官语：",
+            "sourceId": "zaji"
+          },
+          "carrier": null,
+          "medium": null,
+          "relation": null,
+          "names": [],
+          "citations": [],
+          "status": "mapped",
+          "returnReason": null,
+          "note": null
+        },
+        {
+          "id": "doubt#1.1.91",
+          "scene": "credits-notes",
+          "cue": "doubt",
+          "path": [
+            1,
+            1,
+            91
+          ],
+          "depth": 3,
+          "kind": "flat-statement",
+          "role": "editor",
+          "speakerLabel": "编辑",
+          "speakerEntity": null,
+          "speakerSpan": null,
+          "speakerResolved": true,
+          "frame": null,
+          "frameVerb": null,
+          "content": {
+            "start": 28,
+            "end": 42,
+            "quote": "同年，阮峤抵达榆渡，监修津桥"
+          },
+          "quoteFull": null,
+          "quoteMarks": null,
+          "stance": "asserted",
+          "stanceMarkers": [],
+          "parent": "doubt#0",
+          "children": [],
+          "relay": null,
+          "carrier": null,
+          "medium": null,
+          "relation": {
+            "kind": "presence",
+            "subject": "qiao",
+            "object": "ferry",
+            "year": 822,
+            "predicate": {
+              "start": 33,
+              "end": 35,
+              "quote": "抵达"
+            },
+            "subjectSpan": {
+              "start": 31,
+              "end": 33,
+              "quote": "阮峤"
+            },
+            "objectSpan": {
+              "start": 35,
+              "end": 37,
+              "quote": "榆渡"
+            },
+            "yearSpan": null
+          },
+          "names": [
+            {
+              "word": "阮峤",
+              "entityId": "qiao",
+              "kind": "entity",
+              "span": {
+                "start": 31,
+                "end": 33,
+                "quote": "阮峤"
+              },
+              "nodeId": "doubt#1.1.91",
+              "path": [
+                1,
+                1,
+                91
+              ],
+              "placement": "content"
+            },
+            {
+              "word": "榆渡",
+              "entityId": "ferry",
+              "kind": "entity",
+              "span": {
+                "start": 35,
+                "end": 37,
+                "quote": "榆渡"
+              },
+              "nodeId": "doubt#1.1.91",
+              "path": [
+                1,
+                1,
+                91
+              ],
+              "placement": "content"
+            }
+          ],
+          "citations": [
+            {
+              "attestation": "zaji-qiao",
+              "document": "zaji",
+              "edition": "jia-ben",
+              "credit": "拟造《榆渡札记》甲本",
+              "layer": "narrative",
+              "polarity": "supports",
+              "span": {
+                "start": 45,
+                "end": 51,
+                "quote": "阮峤抵达榆渡"
+              },
+              "exact": true,
+              "link": "content-contains-citation",
+              "sourceDigest": "9b8185dbafff6783d43c7e7862be795f89220a53a9d8891b6e31d78cbc3cfea8"
+            }
+          ],
+          "status": "mapped",
+          "returnReason": null,
+          "note": "同句中未被转引的独立事项，与内层引语分开核对"
+        }
+      ],
+      "occurrences": [
+        {
+          "word": "史官",
+          "entityId": null,
+          "kind": "speaker",
+          "span": {
+            "start": 8,
+            "end": 10,
+            "quote": "史官"
+          },
+          "nodeId": "doubt#1.1",
+          "path": [
+            1,
+            1
+          ],
+          "placement": "frame"
+        },
+        {
+          "word": "札记",
+          "entityId": null,
+          "kind": "speaker",
+          "span": {
+            "start": 5,
+            "end": 7,
+            "quote": "札记"
+          },
+          "nodeId": "doubt#1.1",
+          "path": [
+            1,
+            1
+          ],
+          "placement": "frame"
+        },
+        {
+          "word": "阮岑",
+          "entityId": "ruan",
+          "kind": "entity",
+          "span": {
+            "start": 13,
+            "end": 15,
+            "quote": "阮岑"
+          },
+          "nodeId": "doubt#1.1.1",
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "placement": "content"
+        },
+        {
+          "word": "榆渡",
+          "entityId": "ferry",
+          "kind": "entity",
+          "span": {
+            "start": 17,
+            "end": 19,
+            "quote": "榆渡"
+          },
+          "nodeId": "doubt#1.1.1",
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "placement": "content"
+        },
+        {
+          "word": "阮峤",
+          "entityId": "qiao",
+          "kind": "entity",
+          "span": {
+            "start": 31,
+            "end": 33,
+            "quote": "阮峤"
+          },
+          "nodeId": "doubt#1.1.91",
+          "path": [
+            1,
+            1,
+            91
+          ],
+          "placement": "content"
+        },
+        {
+          "word": "榆渡",
+          "entityId": "ferry",
+          "kind": "entity",
+          "span": {
+            "start": 35,
+            "end": 37,
+            "quote": "榆渡"
+          },
+          "nodeId": "doubt#1.1.91",
+          "path": [
+            1,
+            1,
+            91
+          ],
+          "placement": "content"
+        }
+      ],
+      "returns": []
+    },
+    {
+      "scene": "credits-notes",
+      "cue": "missing",
+      "original": {
+        "start": 0,
+        "end": 20,
+        "quote": "札记记载：史官引向导的话说‘阮岑到访榆渡"
+      },
+      "malformed": true,
+      "delimiterIssues": [
+        {
+          "kind": "unclosed-quote",
+          "span": {
+            "start": 13,
+            "end": 20,
+            "quote": "‘阮岑到访榆渡"
+          },
+          "detail": "开引号「‘」后缺少闭引号「’」"
+        }
+      ],
+      "utterances": [
+        {
+          "id": "missing#0",
+          "scene": "credits-notes",
+          "cue": "missing",
+          "path": [
+            0
+          ],
+          "depth": 1,
+          "kind": "editor-voice",
+          "role": "editor",
+          "speakerLabel": "编辑",
+          "speakerEntity": null,
+          "speakerSpan": null,
+          "speakerResolved": true,
+          "frame": null,
+          "frameVerb": null,
+          "content": {
+            "start": 0,
+            "end": 20,
+            "quote": "札记记载：史官引向导的话说‘阮岑到访榆渡"
+          },
+          "quoteFull": null,
+          "quoteMarks": null,
+          "stance": "reported",
+          "stanceMarkers": [],
+          "parent": null,
+          "children": [
+            "missing#1"
+          ],
+          "relay": null,
+          "carrier": null,
+          "medium": null,
+          "relation": null,
+          "names": [],
+          "citations": [],
+          "status": "mapped",
+          "returnReason": null,
+          "note": "片尾史料说明的撰写者，是整句转述最外层的声音"
+        },
+        {
+          "id": "missing#1",
+          "scene": "credits-notes",
+          "cue": "missing",
+          "path": [
+            1
+          ],
+          "depth": 1,
+          "kind": "flat-statement",
+          "role": "unknown",
+          "speakerLabel": null,
+          "speakerEntity": null,
+          "speakerSpan": null,
+          "speakerResolved": false,
+          "frame": null,
+          "frameVerb": null,
+          "content": {
+            "start": 0,
+            "end": 20,
+            "quote": "札记记载：史官引向导的话说‘阮岑到访榆渡"
+          },
+          "quoteFull": null,
+          "quoteMarks": null,
+          "stance": "unknown",
+          "stanceMarkers": [],
+          "parent": "missing#0",
+          "children": [],
+          "relay": null,
+          "carrier": null,
+          "medium": null,
+          "relation": null,
+          "names": [],
+          "citations": [],
+          "status": "malformed",
+          "returnReason": "引号未闭合或闭引号多余，该层边界无法确定，退回编辑补引号",
+          "note": "开引号「‘」后缺少闭引号「’」"
+        }
+      ],
+      "occurrences": [],
+      "returns": [
+        {
+          "utterance": "missing#1",
+          "reason": "引号未闭合或闭引号多余，该层边界无法确定，退回编辑补引号",
+          "span": {
+            "start": 0,
+            "end": 20,
+            "quote": "札记记载：史官引向导的话说‘阮岑到访榆渡"
+          }
+        }
+      ]
+    },
+    {
+      "scene": "credits-notes",
+      "cue": "unclear",
+      "original": {
+        "start": 0,
+        "end": 27,
+        "quote": "札记所录为无主引文：“阮岑到访榆渡”，说话人已不可考。"
+      },
+      "malformed": false,
+      "delimiterIssues": [],
+      "utterances": [
+        {
+          "id": "unclear#0",
+          "scene": "credits-notes",
+          "cue": "unclear",
+          "path": [
+            0
+          ],
+          "depth": 1,
+          "kind": "editor-voice",
+          "role": "editor",
+          "speakerLabel": "编辑",
+          "speakerEntity": null,
+          "speakerSpan": null,
+          "speakerResolved": true,
+          "frame": null,
+          "frameVerb": null,
+          "content": {
+            "start": 0,
+            "end": 27,
+            "quote": "札记所录为无主引文：“阮岑到访榆渡”，说话人已不可考。"
+          },
+          "quoteFull": null,
+          "quoteMarks": null,
+          "stance": "reported",
+          "stanceMarkers": [],
+          "parent": null,
+          "children": [
+            "unclear#1.1.1",
+            "unclear#1.1.91"
+          ],
+          "relay": null,
+          "carrier": null,
+          "medium": null,
+          "relation": null,
+          "names": [],
+          "citations": [],
+          "status": "mapped",
+          "returnReason": null,
+          "note": "片尾史料说明的撰写者，是整句转述最外层的声音"
+        },
+        {
+          "id": "unclear#1.1.1",
+          "scene": "credits-notes",
+          "cue": "unclear",
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "depth": 3,
+          "kind": "quoted-utterance",
+          "role": "notebook",
+          "speakerLabel": "札记",
+          "speakerEntity": null,
+          "speakerSpan": {
+            "start": 0,
+            "end": 2,
+            "quote": "札记"
+          },
+          "speakerResolved": false,
+          "frame": {
+            "start": 0,
+            "end": 2,
+            "quote": "札记"
+          },
+          "frameVerb": "所录",
+          "content": {
+            "start": 11,
+            "end": 17,
+            "quote": "阮岑到访榆渡"
+          },
+          "quoteFull": {
+            "start": 10,
+            "end": 18,
+            "quote": "“阮岑到访榆渡”"
+          },
+          "quoteMarks": {
+            "open": "“",
+            "close": "”",
+            "openAt": 10,
+            "closeAt": 17
+          },
+          "stance": "asserted",
+          "stanceMarkers": [],
+          "parent": "unclear#0",
+          "children": [],
+          "relay": null,
+          "carrier": {
+            "label": "札记",
+            "entityId": null,
+            "role": "notebook",
+            "span": {
+              "start": 0,
+              "end": 2,
+              "quote": "札记"
+            },
+            "frameText": "札记所录",
+            "sourceId": "zaji"
+          },
+          "medium": null,
+          "relation": {
+            "kind": "presence",
+            "subject": "ruan",
+            "object": "ferry",
+            "year": 822,
+            "predicate": {
+              "start": 13,
+              "end": 15,
+              "quote": "到访"
+            },
+            "subjectSpan": {
+              "start": 11,
+              "end": 13,
+              "quote": "阮岑"
+            },
+            "objectSpan": {
+              "start": 15,
+              "end": 17,
+              "quote": "榆渡"
+            },
+            "yearSpan": null
+          },
+          "names": [
+            {
+              "word": "阮岑",
+              "entityId": "ruan",
+              "kind": "entity",
+              "span": {
+                "start": 11,
+                "end": 13,
+                "quote": "阮岑"
+              },
+              "nodeId": "unclear#1.1.1",
+              "path": [
+                1,
+                1,
+                1
+              ],
+              "placement": "content"
+            },
+            {
+              "word": "榆渡",
+              "entityId": "ferry",
+              "kind": "entity",
+              "span": {
+                "start": 15,
+                "end": 17,
+                "quote": "榆渡"
+              },
+              "nodeId": "unclear#1.1.1",
+              "path": [
+                1,
+                1,
+                1
+              ],
+              "placement": "content"
+            }
+          ],
+          "citations": [
+            {
+              "attestation": "letter-confirm",
+              "document": "letter",
+              "edition": "yuan-xin",
+              "credit": "拟造沈晦《北行原信》",
+              "layer": "direct",
+              "polarity": "supports",
+              "span": {
+                "start": 15,
+                "end": 21,
+                "quote": "阮岑到访榆渡"
+              },
+              "exact": true,
+              "link": "exact-equal",
+              "sourceDigest": "662f4d7a890d29dd544b17386de28b415b17654a9e2fcd8cbb3760ac578e283d"
+            },
+            {
+              "attestation": "zaji-guide",
+              "document": "zaji",
+              "edition": "jia-ben",
+              "credit": "拟造《榆渡札记》甲本",
+              "layer": "hearsay",
+              "polarity": "supports",
+              "span": {
+                "start": 20,
+                "end": 26,
+                "quote": "阮岑到访榆渡"
+              },
+              "exact": true,
+              "link": "exact-equal",
+              "sourceDigest": "9b8185dbafff6783d43c7e7862be795f89220a53a9d8891b6e31d78cbc3cfea8"
+            }
+          ],
+          "status": "return-editor",
+          "returnReason": "引号内发言找不到可确认的出声人（无归属帧或称呼不明），该层退回编辑补明说话人",
+          "note": null
+        },
+        {
+          "id": "unclear#1.1.91",
+          "scene": "credits-notes",
+          "cue": "unclear",
+          "path": [
+            1,
+            1,
+            91
+          ],
+          "depth": 3,
+          "kind": "flat-statement",
+          "role": "editor",
+          "speakerLabel": "编辑",
+          "speakerEntity": null,
+          "speakerSpan": null,
+          "speakerResolved": true,
+          "frame": null,
+          "frameVerb": null,
+          "content": {
+            "start": 19,
+            "end": 26,
+            "quote": "说话人已不可考"
+          },
+          "quoteFull": null,
+          "quoteMarks": null,
+          "stance": "doubt",
+          "stanceMarkers": [
+            {
+              "start": 23,
+              "end": 26,
+              "quote": "不可考"
+            }
+          ],
+          "parent": "unclear#0",
+          "children": [],
+          "relay": null,
+          "carrier": null,
+          "medium": null,
+          "relation": null,
+          "names": [],
+          "citations": [],
+          "status": "mapped",
+          "returnReason": null,
+          "note": "同句中未被转引的独立事项，与内层引语分开核对"
+        }
+      ],
+      "occurrences": [
+        {
+          "word": "札记",
+          "entityId": null,
+          "kind": "document",
+          "span": {
+            "start": 0,
+            "end": 2,
+            "quote": "札记"
+          },
+          "nodeId": "unclear#1.1",
+          "path": [
+            1,
+            1
+          ],
+          "placement": "frame"
+        },
+        {
+          "word": "阮岑",
+          "entityId": "ruan",
+          "kind": "entity",
+          "span": {
+            "start": 11,
+            "end": 13,
+            "quote": "阮岑"
+          },
+          "nodeId": "unclear#1.1.1",
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "placement": "content"
+        },
+        {
+          "word": "榆渡",
+          "entityId": "ferry",
+          "kind": "entity",
+          "span": {
+            "start": 15,
+            "end": 17,
+            "quote": "榆渡"
+          },
+          "nodeId": "unclear#1.1.1",
+          "path": [
+            1,
+            1,
+            1
+          ],
+          "placement": "content"
+        }
+      ],
+      "returns": [
+        {
+          "utterance": "unclear#1.1.1",
+          "reason": "引号内发言找不到可确认的出声人（无归属帧或称呼不明），该层退回编辑补明说话人",
+          "span": {
+            "start": 11,
+            "end": 17,
+            "quote": "阮岑到访榆渡"
+          }
+        }
+      ]
+    }
+  ],
+  "summary": {
+    "cues": 5,
+    "utterances": 15,
+    "returns": 2,
+    "malformed": 1,
+    "citations": 9
+  },
+  "digest": "72041641a11461b9caaf1d645aa57d4a808c25c5b1d7eddc0e35b3a1e48594b3"
+}

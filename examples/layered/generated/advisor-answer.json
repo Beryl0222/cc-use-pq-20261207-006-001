@@ -1,0 +1,17 @@
+{
+  "ticket": "layer-advisor-1",
+  "fingerprint": "db393c592751c8c23fe5f3e50cedc679cefef689dad56d6d9267c99b09380a11",
+  "reviewer": "advisor-shen",
+  "answers": [
+    {
+      "assertion": "fdd329100720699d0b2f7093c6c11e",
+      "disposition": "approve",
+      "note": "两层引文边界与一手坐标复核无误，同意上科普页"
+    },
+    {
+      "assertion": "1fe42e6bb04b4707e0f4f9850ef885",
+      "disposition": "approve",
+      "note": "两层引文边界与一手坐标复核无误，同意上科普页"
+    }
+  ]
+}

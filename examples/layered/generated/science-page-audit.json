@@ -1,0 +1,179 @@
+{
+  "schema": 1,
+  "deskFingerprint": "cac86c505cb75fa2e772045f9bb71a1b10100fd31bfd1430bdf935eb805ad741",
+  "rule": "仅当关系经研究员+顾问两级不同人员通过、有逐字一手史料支持，且承载层为编辑自身陈述或一手直接确认时才进入科普页；转引、质疑、缺引号、说话人不明一律扣留该层。",
+  "shown": [
+    {
+      "scene": "credits-notes",
+      "cue": "direct",
+      "cueText": "关于阮岑，史官沈晦在原信中确认：“阮岑到访榆渡”。",
+      "assertion": "fdd329100720699d0b2f7093c6c11e",
+      "relation": {
+        "kind": "presence",
+        "subject": "ruan",
+        "object": "ferry",
+        "year": 822
+      },
+      "origin": "direct-confirmation",
+      "reviewers": [
+        {
+          "role": "advisor",
+          "reviewer": "advisor-shen"
+        },
+        {
+          "role": "researcher",
+          "reviewer": "clerk-lin"
+        }
+      ],
+      "layer": {
+        "nodeId": "direct#1.1.1",
+        "path": [
+          1,
+          1,
+          1
+        ],
+        "role": "letter",
+        "speakerLabel": "史官沈晦",
+        "stance": "asserted",
+        "chain": [
+          "编辑层：credits-notes/direct 整句转述",
+          "一手载体：原信",
+          "发言层：史官原信＝史官沈晦｜立场 肯定陈述"
+        ]
+      },
+      "evidence": [
+        {
+          "attestation": "letter-confirm",
+          "document": "letter",
+          "edition": "yuan-xin",
+          "credit": "拟造沈晦《北行原信》",
+          "layer": "direct",
+          "span": {
+            "start": 15,
+            "end": 21,
+            "quote": "阮岑到访榆渡"
+          },
+          "exact": true
+        }
+      ]
+    },
+    {
+      "scene": "credits-notes",
+      "cue": "doubt",
+      "cueText": "景和二年，札记引史官语：“阮岑到访榆渡？此事尚待查证。”同年，阮峤抵达榆渡，监修津桥。",
+      "assertion": "1fe42e6bb04b4707e0f4f9850ef885",
+      "relation": {
+        "kind": "presence",
+        "subject": "qiao",
+        "object": "ferry",
+        "year": 822
+      },
+      "origin": "editor-flat",
+      "reviewers": [
+        {
+          "role": "advisor",
+          "reviewer": "advisor-shen"
+        },
+        {
+          "role": "researcher",
+          "reviewer": "clerk-lin"
+        }
+      ],
+      "layer": {
+        "nodeId": "doubt#1.1.91",
+        "path": [
+          1,
+          1,
+          91
+        ],
+        "role": "editor",
+        "speakerLabel": "编辑",
+        "stance": "asserted",
+        "chain": [
+          "编辑层：credits-notes/doubt 整句转述",
+          "发言层：编辑＝编辑｜立场 肯定陈述"
+        ]
+      },
+      "evidence": [
+        {
+          "attestation": "zaji-qiao",
+          "document": "zaji",
+          "edition": "jia-ben",
+          "credit": "拟造《榆渡札记》甲本",
+          "layer": "narrative",
+          "span": {
+            "start": 45,
+            "end": 51,
+            "quote": "阮峤抵达榆渡"
+          },
+          "exact": true
+        }
+      ]
+    }
+  ],
+  "withheld": [
+    {
+      "scene": "credits-notes",
+      "cue": "chain",
+      "nodeId": "chain#1.1.1",
+      "relation": "presence/ruan/ferry/822",
+      "reason": "nested-relay-hearsay",
+      "detail": "关系由外层转述链中的最内层他人说出，编辑未在本层直接确认"
+    },
+    {
+      "scene": "credits-notes",
+      "cue": "chain",
+      "nodeId": "chain#1.1.90",
+      "relation": null,
+      "reason": "inner-stance-doubt",
+      "detail": "该层立场为「doubt」，疑问/否定/存疑不得作为确定关系上页"
+    },
+    {
+      "scene": "credits-notes",
+      "cue": "doubt",
+      "nodeId": "doubt#1.1.1",
+      "relation": "presence/ruan/ferry/822",
+      "reason": "inner-stance-question",
+      "detail": "该层立场为「question」，疑问/否定/存疑不得作为确定关系上页"
+    },
+    {
+      "scene": "credits-notes",
+      "cue": "doubt",
+      "nodeId": "doubt#1.1.2",
+      "relation": null,
+      "reason": "inner-stance-doubt",
+      "detail": "该层立场为「doubt」，疑问/否定/存疑不得作为确定关系上页"
+    },
+    {
+      "scene": "credits-notes",
+      "cue": "missing",
+      "nodeId": "missing#1",
+      "relation": null,
+      "reason": "malformed-quote",
+      "detail": "引号边界缺失，无法确认引文覆盖范围"
+    },
+    {
+      "scene": "credits-notes",
+      "cue": "unclear",
+      "nodeId": "unclear#1.1.1",
+      "relation": "presence/ruan/ferry/822",
+      "reason": "speaker-unresolved-return-editor",
+      "detail": "引号内发言找不到可确认的出声人（无归属帧或称呼不明），该层退回编辑补明说话人"
+    },
+    {
+      "scene": "credits-notes",
+      "cue": "unclear",
+      "nodeId": "unclear#1.1.91",
+      "relation": null,
+      "reason": "inner-stance-doubt",
+      "detail": "该层立场为「doubt」，疑问/否定/存疑不得作为确定关系上页"
+    }
+  ],
+  "verdict": {
+    "pass": true,
+    "shown": 2,
+    "withheld": 7,
+    "cleared": 2
+  },
+  "digest": "b225c9a279415dbaa8cef7193c90483002fe5d78555a1fa0a905abde03b057c8"
+}

@@ -1,0 +1,381 @@
+{
+  "schema": 1,
+  "work": {
+    "id": "layered-evidence-desk",
+    "entities": [
+      {
+        "id": "ferry",
+        "kind": "place",
+        "name": "榆渡",
+        "aliases": []
+      },
+      {
+        "id": "guide",
+        "kind": "person",
+        "name": "向导",
+        "aliases": []
+      },
+      {
+        "id": "historian",
+        "kind": "person",
+        "name": "沈晦",
+        "aliases": []
+      },
+      {
+        "id": "qiao",
+        "kind": "person",
+        "name": "阮峤",
+        "aliases": []
+      },
+      {
+        "id": "ruan",
+        "kind": "person",
+        "name": "阮岑",
+        "aliases": []
+      }
+    ],
+    "years": [
+      {
+        "name": "景和",
+        "first": 821,
+        "last": 830
+      }
+    ],
+    "sources": [
+      {
+        "id": "letter",
+        "edition": "yuan-xin",
+        "credit": "拟造沈晦《北行原信》",
+        "kind": "primary",
+        "text": "景和二年九月，沈晦自榆渡致书：阮岑到访榆渡，渡口舟楫通畅，可备一问。",
+        "labels": [
+          "原信",
+          "北行原信",
+          "书信"
+        ]
+      },
+      {
+        "id": "zaji",
+        "edition": "jia-ben",
+        "credit": "拟造《榆渡札记》甲本",
+        "kind": "primary",
+        "text": "景和二年秋，史官沈晦过榆渡，引向导言：“阮岑到访榆渡。”既而曰：“此事尚待查证。”\n同年，阮峤抵达榆渡，监修津桥。",
+        "labels": [
+          "札记",
+          "榆渡札记"
+        ]
+      }
+    ],
+    "attestations": [
+      {
+        "id": "letter-confirm",
+        "kind": "presence",
+        "subject": "ruan",
+        "object": "ferry",
+        "year": 822,
+        "polarity": "supports",
+        "document": "letter",
+        "span": {
+          "start": 15,
+          "end": 21,
+          "quote": "阮岑到访榆渡"
+        },
+        "layer": "direct"
+      },
+      {
+        "id": "zaji-guide",
+        "kind": "presence",
+        "subject": "ruan",
+        "object": "ferry",
+        "year": 822,
+        "polarity": "supports",
+        "document": "zaji",
+        "span": {
+          "start": 20,
+          "end": 26,
+          "quote": "阮岑到访榆渡"
+        },
+        "layer": "hearsay"
+      },
+      {
+        "id": "zaji-qiao",
+        "kind": "presence",
+        "subject": "qiao",
+        "object": "ferry",
+        "year": 822,
+        "polarity": "supports",
+        "document": "zaji",
+        "span": {
+          "start": 45,
+          "end": 51,
+          "quote": "阮峤抵达榆渡"
+        },
+        "layer": "narrative"
+      }
+    ],
+    "scenes": [
+      {
+        "id": "credits-notes",
+        "title": "片尾史料说明·分层核对",
+        "style": "explanation",
+        "anchorYear": 822,
+        "cues": [
+          {
+            "id": "direct",
+            "at": 1000,
+            "ends": 5000,
+            "form": "note",
+            "speaker": null,
+            "text": "关于阮岑，史官沈晦在原信中确认：“阮岑到访榆渡”。"
+          },
+          {
+            "id": "chain",
+            "at": 6000,
+            "ends": 11000,
+            "form": "note",
+            "speaker": null,
+            "text": "札记记载：史官引向导的话说‘阮岑到访榆渡’，随即声明这件事尚待查证。"
+          },
+          {
+            "id": "doubt",
+            "at": 12000,
+            "ends": 19000,
+            "form": "note",
+            "speaker": null,
+            "text": "景和二年，札记引史官语：“阮岑到访榆渡？此事尚待查证。”同年，阮峤抵达榆渡，监修津桥。"
+          },
+          {
+            "id": "missing",
+            "at": 20000,
+            "ends": 24000,
+            "form": "note",
+            "speaker": null,
+            "text": "札记记载：史官引向导的话说‘阮岑到访榆渡"
+          },
+          {
+            "id": "unclear",
+            "at": 25000,
+            "ends": 30000,
+            "form": "note",
+            "speaker": null,
+            "text": "札记所录为无主引文：“阮岑到访榆渡”，说话人已不可考。"
+          }
+        ]
+      }
+    ]
+  },
+  "checks": [
+    {
+      "assertion": {
+        "id": "fdd329100720699d0b2f7093c6c11e",
+        "scene": "credits-notes",
+        "cue": "direct",
+        "span": {
+          "start": 17,
+          "end": 23,
+          "quote": "阮岑到访榆渡"
+        },
+        "kind": "presence",
+        "subject": "ruan",
+        "object": "ferry",
+        "year": 822,
+        "view": "asserted",
+        "yearEvidence": null,
+        "subjectEvidence": {
+          "id": "credits-notes/direct/17/19",
+          "scene": "credits-notes",
+          "cue": "direct",
+          "span": {
+            "start": 17,
+            "end": 19,
+            "quote": "阮岑"
+          }
+        },
+        "objectEvidence": {
+          "id": "credits-notes/direct/21/23",
+          "scene": "credits-notes",
+          "cue": "direct",
+          "span": {
+            "start": 21,
+            "end": 23,
+            "quote": "榆渡"
+          }
+        },
+        "predicate": {
+          "start": 19,
+          "end": 21,
+          "quote": "到访"
+        },
+        "audience": "explanation",
+        "speaker": null,
+        "layer": {
+          "kind": "direct-confirmation",
+          "speaker": null,
+          "document": "letter"
+        }
+      },
+      "support": [
+        {
+          "id": "letter-confirm",
+          "kind": "presence",
+          "subject": "ruan",
+          "object": "ferry",
+          "year": 822,
+          "polarity": "supports",
+          "document": "letter",
+          "span": {
+            "start": 15,
+            "end": 21,
+            "quote": "阮岑到访榆渡"
+          },
+          "layer": "direct"
+        }
+      ],
+      "contrary": [],
+      "background": [
+        {
+          "id": "zaji-guide",
+          "kind": "presence",
+          "subject": "ruan",
+          "object": "ferry",
+          "year": 822,
+          "polarity": "supports",
+          "document": "zaji",
+          "span": {
+            "start": 20,
+            "end": 26,
+            "quote": "阮岑到访榆渡"
+          },
+          "layer": "hearsay"
+        }
+      ],
+      "state": "matched"
+    },
+    {
+      "assertion": {
+        "id": "1fe42e6bb04b4707e0f4f9850ef885",
+        "scene": "credits-notes",
+        "cue": "doubt",
+        "span": {
+          "start": 0,
+          "end": 42,
+          "quote": "景和二年，札记引史官语：“阮岑到访榆渡？此事尚待查证。”同年，阮峤抵达榆渡，监修津桥"
+        },
+        "kind": "presence",
+        "subject": "qiao",
+        "object": "ferry",
+        "year": 822,
+        "view": "asserted",
+        "yearEvidence": {
+          "id": "credits-notes/doubt/0/4",
+          "scene": "credits-notes",
+          "cue": "doubt",
+          "span": {
+            "start": 0,
+            "end": 4,
+            "quote": "景和二年"
+          }
+        },
+        "subjectEvidence": {
+          "id": "credits-notes/doubt/31/33",
+          "scene": "credits-notes",
+          "cue": "doubt",
+          "span": {
+            "start": 31,
+            "end": 33,
+            "quote": "阮峤"
+          }
+        },
+        "objectEvidence": {
+          "id": "credits-notes/doubt/35/37",
+          "scene": "credits-notes",
+          "cue": "doubt",
+          "span": {
+            "start": 35,
+            "end": 37,
+            "quote": "榆渡"
+          }
+        },
+        "predicate": {
+          "start": 33,
+          "end": 35,
+          "quote": "抵达"
+        },
+        "audience": "explanation",
+        "speaker": null
+      },
+      "support": [
+        {
+          "id": "zaji-qiao",
+          "kind": "presence",
+          "subject": "qiao",
+          "object": "ferry",
+          "year": 822,
+          "polarity": "supports",
+          "document": "zaji",
+          "span": {
+            "start": 45,
+            "end": 51,
+            "quote": "阮峤抵达榆渡"
+          },
+          "layer": "narrative"
+        }
+      ],
+      "contrary": [],
+      "background": [],
+      "state": "matched"
+    }
+  ],
+  "alerts": [
+    {
+      "id": "credits-notes-chain-0-unparsed-relation",
+      "kind": "unparsed-relation",
+      "scene": "credits-notes",
+      "cue": "chain",
+      "span": {
+        "start": 0,
+        "end": 33,
+        "quote": "札记记载：史官引向导的话说‘阮岑到访榆渡’，随即声明这件事尚待查证"
+      },
+      "detail": "内层引文出现历史关系，不能替代对引文中陈述的核对"
+    },
+    {
+      "id": "credits-notes-doubt-0-unparsed-relation",
+      "kind": "unparsed-relation",
+      "scene": "credits-notes",
+      "cue": "doubt",
+      "span": {
+        "start": 0,
+        "end": 42,
+        "quote": "景和二年，札记引史官语：“阮岑到访榆渡？此事尚待查证。”同年，阮峤抵达榆渡，监修津桥"
+      },
+      "detail": "内层引文出现历史关系，不能替代对引文中陈述的核对"
+    },
+    {
+      "id": "credits-notes-missing-0-unclosed-delimiter",
+      "kind": "unclosed-delimiter",
+      "scene": "credits-notes",
+      "cue": "missing",
+      "span": {
+        "start": 0,
+        "end": 20,
+        "quote": "札记记载：史官引向导的话说‘阮岑到访榆渡"
+      },
+      "detail": "引号或括号边界有误"
+    },
+    {
+      "id": "credits-notes-unclear-0-unparsed-relation",
+      "kind": "unparsed-relation",
+      "scene": "credits-notes",
+      "cue": "unclear",
+      "span": {
+        "start": 0,
+        "end": 26,
+        "quote": "札记所录为无主引文：“阮岑到访榆渡”，说话人已不可考"
+      },
+      "detail": "内层引文出现历史关系，不能替代对引文中陈述的核对"
+    }
+  ],
+  "fingerprint": "cac86c505cb75fa2e772045f9bb71a1b10100fd31bfd1430bdf935eb805ad741",
+  "reviews": []
+}

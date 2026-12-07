@@ -1,0 +1,18 @@
+{
+  "ok": true,
+  "scenarios": [
+    "direct",
+    "chain",
+    "innerDoubt",
+    "missingQuote",
+    "unclearSpeaker",
+    "pageGate",
+    "publish"
+  ],
+  "pageShown": [
+    "direct:presence/ruan->ferry",
+    "doubt:presence/qiao->ferry"
+  ],
+  "deltaQuoteCitations": 2,
+  "deltaCommaCitations": 2
+}
